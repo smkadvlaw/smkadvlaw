@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SMK Lawyers - Advocates in Chennai and Tamil Nadu. Expertise in Anticipatory Bail, Alimony, Criminal, Civil, Consumer, Writ Petition, Waqf, etc.">
+    <title>SMK Lawyers | Justice You Deserve</title>
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-790724215"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-790724215');
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #1a237e;
+            --secondary-color: #e8491d;
+            --bg-light: #f4f7f6;
+            --text-dark: #2c3e50;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --transition: all 0.3s ease-in-out;
+            --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Base Styles & Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.7; color: var(--text-dark); background-color: var(--bg-light); overflow-x: hidden; }
+        h1, h2, h3, .logo { font-family: 'Playfair Display', serif; }
+        .container { width: 90%; max-width: 1200px; margin: auto; padding: 0 20px; }
+        a { text-decoration: none; color: var(--primary-color); transition: var(--transition); }
+
+        /* Header */
+        header {
+            background: rgba(26, 35, 126, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            color: var(--white);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--secondary-color);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .header-content { display: flex; justify-content: space-between; align-items: center; }
+        header .logo { font-size: 28px; font-weight: 700; letter-spacing: 1px; color: var(--white); }
+        header .logo span { color: var(--secondary-color); }
+        header nav ul { list-style: none; display: flex; align-items: center; gap: 25px; }
+        header nav a { color: var(--white); text-transform: uppercase; font-size: 14px; font-weight: 500; letter-spacing: 0.5px; }
+        header nav a:hover { color: var(--secondary-color); }
+        .lang-toggle { background: var(--secondary-color); padding: 8px 15px; border-radius: 4px; font-weight: 600; }
+        .lang-toggle:hover { background: var(--white); color: var(--secondary-color) !important; }
+
+        /* Hero Section */
+        #hero {
+            background: linear-gradient(to right, rgba(26, 35, 126, 0.9), rgba(10, 15, 50, 0.8)), 
+                        url('https://images.unsplash.com/photo-1589829085413-56de8ae18c73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            color: var(--white);
+            text-align: center;
+            padding: 120px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 70vh;
+        }
+        .hero-content { max-width: 800px; }
+        #hero h1 { font-size: 52px; margin-bottom: 20px; line-height: 1.2; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        #hero h2 { font-size: 32px; margin-bottom: 10px; font-weight: 400;}
+        #hero h3 { font-size: 24px; margin-bottom: 20px; color: var(--secondary-color);}
+        #hero p { font-size: 20px; margin-bottom: 40px; font-weight: 300; color: #e2e8f0; }
+
+        /* Buttons */
+        .btn-primary, .btn-secondary {
+            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            padding: 15px 30px; font-size: 16px; font-weight: 600; border-radius: 5px; cursor: pointer; margin: 10px; transition: var(--transition);
+        }
+        .btn-primary { background: var(--secondary-color); color: var(--white); border: 2px solid var(--secondary-color); }
+        .btn-primary:hover { background: transparent; color: var(--secondary-color); }
+        .btn-secondary { background: transparent; color: var(--white); border: 2px solid var(--white); }
+        .btn-secondary:hover { background: var(--white); color: var(--primary-color); }
+
+        /* Sections */
+        section { padding: 80px 0; }
+        .section-title { text-align: center; color: var(--primary-color); font-size: 36px; margin-bottom: 50px; position: relative; }
+        .section-title::after { content: ''; width: 60px; height: 3px; background: var(--secondary-color); display: block; margin: 15px auto 0; }
+
+        /* About & Core Values Styles */
+        #about { background: var(--white); }
+        .content-box { background: var(--white); border-radius: 12px; padding: 50px; box-shadow: var(--box-shadow); border-top: 5px solid var(--primary-color); margin-bottom: 40px; }
+        .content-box h3 { color: var(--primary-color); margin-bottom: 20px; font-size: 24px; }
+        .content-box p { margin-bottom: 20px; font-size: 17px; }
+        .mission-vision { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 40px; }
+        .mv-card { background: var(--bg-light); padding: 30px; border-radius: 8px; border-top: 4px solid var(--secondary-color); }
+        .mv-card i { font-size: 30px; color: var(--primary-color); margin-bottom: 15px; }
+        .mv-card h4 { color: var(--primary-color); margin-bottom: 15px; font-size: 20px; }
+
+        /* Practice Areas Detailed Styles */
+        #practice { background: var(--bg-light); }
+        .practice-detail { background: var(--white); border-radius: 12px; padding: 40px; margin-bottom: 40px; box-shadow: var(--box-shadow); border-left: 6px solid var(--primary-color); }
+        .practice-detail h3 { color: var(--primary-color); font-size: 28px; margin-bottom: 20px; display: flex; align-items: center; gap: 15px; }
+        .practice-detail h3 i { color: var(--secondary-color); }
+        .practice-detail ul { list-style: none; padding-left: 0; }
+        .practice-detail ul li { position: relative; padding-left: 30px; margin-bottom: 15px; font-size: 17px; }
+        .practice-detail ul li::before { content: '\f058'; font-family: 'FontAwesome'; position: absolute; left: 0; color: var(--secondary-color); }
+
+        /* FAQ Styles */
+        #faq { background: var(--white); }
+        .faq-container { max-width: 900px; margin: 0 auto; }
+        .faq-item { background: var(--bg-light); border-radius: 8px; margin-bottom: 20px; box-shadow: var(--box-shadow); overflow: hidden; border-left: 4px solid var(--primary-color); }
+        .faq-question { padding: 20px 30px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600; color: var(--primary-color); transition: var(--transition); font-size: 18px; }
+        .faq-question:hover { background: #e2e8f0; }
+        .faq-answer { padding: 0 30px 20px; color: var(--text-dark); line-height: 1.8; display: none; margin-top: 10px; }
+        .faq-icon { transition: transform 0.3s ease; }
+
+        /* Contact Section */
+        #contact { background: var(--bg-light); }
+        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 50px; }
+        .form-box { background: var(--white); padding: 40px; border-radius: 12px; box-shadow: var(--box-shadow); border-top: 6px solid var(--primary-color); }
+        .form-box h3 { color: var(--primary-color); margin-bottom: 25px; font-size: 24px; }
+        .contact-form .form-group { margin-bottom: 20px; }
+        .contact-form label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 14px; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 12px 15px; border: 1px solid #cbd5e1; border-radius: 5px; font-family: 'Inter', sans-serif; font-size: 15px; transition: var(--transition); background: var(--bg-light); }
+        .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--primary-color); box-shadow: 0 0 0 3px rgba(26, 35, 126, 0.1); }
+        .details-box h2 { color: var(--primary-color); margin-bottom: 25px; }
+        .details-box p { margin-bottom: 20px; display: flex; align-items: flex-start; gap: 15px; }
+        .details-box i { color: var(--secondary-color); font-size: 20px; margin-top: 5px; }
+        .contact-numbers { background: var(--white); padding: 25px; border-radius: 8px; margin-top: 30px; border-left: 6px solid var(--secondary-color); box-shadow: var(--box-shadow); }
+
+        /* Footer */
+        footer { background: #111827; color: #9ca3af; text-align: center; padding: 40px 20px 20px; font-size: 14px; }
+        .footer-disclaimer { max-width: 900px; margin: 0 auto 30px; padding-bottom: 20px; border-bottom: 1px solid #374151; line-height: 1.8; }
+        .footer-copyright { color: #f3f4f6; }
+
+        /* Scroll Animations */
+        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        /* Responsive */
+        @media(max-width: 900px) {
+            #hero h1 { font-size: 40px; }
+            .header-content { flex-direction: column; gap: 15px; }
+            header nav ul { flex-wrap: wrap; justify-content: center; }
+        }
+        @media(max-width: 600px) {
+            #hero h1 { font-size: 32px; }
+            .btn-primary, .btn-secondary { width: 100%; margin: 10px 0; }
+            .content-box, .practice-detail, .form-box { padding: 30px 20px; }
+            .mission-vision { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <a href="#hero" class="logo">SMK <span>Lawyers</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#practice">Practice Areas</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" class="lang-toggle"><i class="fa-solid fa-language"></i> EN / தமிழ்</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container hero-content fade-in">
+            <h1>Top Advocates and Lawyers in Chennai and Tamil Nadu</h1>
+            <h2>Expert Legal Approach</h2>	
+            <h3>We believe justice only</h3>
+            <p>Providing strategic representation at every stage of the legal process and proceedings right from the trial courts to the top court of India - Supreme Court of India. We protect your rights with clear, actionable advice.</p>
+            <a href="#contact" class="btn-primary"><i class="fa-solid fa-scale-balanced"></i> Request Consultation</a>
+            <a href="tel:+918778740534" class="btn-secondary"><i class="fa-solid fa-phone"></i> +91 87787 40534</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container fade-in">
+            <h2 class="section-title">About SMK Lawyers</h2>
+            <div class="content-box">
+                <h3>Our Story</h3>
+                <p>At <strong>SMK Lawyers and Associates</strong>, strategic courtroom advocacy are the cornerstones of our practice. We provide high-caliber, meticulous representation to clients facing multifaceted legal challenges throughout Tamil Nadu and across India.</p>
+                <p>Our legal team, led by Senior Advocate Murali Krishnan, brings deep expertise to high-stakes litigation, demonstrating a proven history of success in our cases. We possess specialized proficiency in all fields of law and advocacy. We offer strategic and pragmatic representation in all law matters, from trial courts to the Supreme Court of India.</p>
+                <p>We empower our clients with complete transparency. We provide triangular consultancy in English, Tamil, and Hindi. Analyzing legal precedents is our primary focus, safeguarding your legal rights across all judicial forums.</p>
+
+                <div class="mission-vision">
+                    <div class="mv-card">
+                        <i class="fa-solid fa-bullseye"></i>
+                        <h4>Our Mission</h4>
+                        <p>To provide strategic, ethical, and effective legal representation while maintaining the highest standards of integrity and transparency.</p>
+                    </div>
+                    <div class="mv-card">
+                        <i class="fa-solid fa-eye"></i>
+                        <h4>Our Vision</h4>
+                        <p>To be the leading law firm in Tamil Nadu, recognized for our commitment to justice and our ability to solve complex legal problems.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-box">
+                <h3>Our Core Values</h3>
+                <ul style="list-style: none; padding-left: 0;">
+                    <li style="margin-bottom: 15px; position: relative; padding-left: 30px;">
+                        <i class="fa-solid fa-check-circle" style="color: var(--secondary-color); position: absolute; left: 0; top: 5px;"></i>
+                        <strong>Integrity:</strong> We adhere to the highest ethical standards in all our dealings.
+                    </li>
+                    <li style="margin-bottom: 15px; position: relative; padding-left: 30px;">
+                        <i class="fa-solid fa-check-circle" style="color: var(--secondary-color); position: absolute; left: 0; top: 5px;"></i>
+                        <strong>Excellence:</strong> We strive for excellence in every case we handle.
+                    </li>
+                    <li style="margin-bottom: 15px; position: relative; padding-left: 30px;">
+                        <i class="fa-solid fa-check-circle" style="color: var(--secondary-color); position: absolute; left: 0; top: 5px;"></i>
+                        <strong>Client Focus:</strong> Our clients' interests and rights are our top priority.
+                    </li>
+                    <li style="margin-bottom: 15px; position: relative; padding-left: 30px;">
+                        <i class="fa-solid fa-check-circle" style="color: var(--secondary-color); position: absolute; left: 0; top: 5px;"></i>
+                        <strong>Transparency:</strong> We believe in clear and honest communication with our clients.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="practice">
+        <div class="container fade-in">
+            <h2 class="section-title">Our Practice Areas</h2>
+            
+            <div class="practice-detail">
+                <h3><i class="fa-solid fa-users-between-lines"></i> Family & Matrimonial Disputes</h3>
+                <ul>
+                    <li><strong>Divorce Proceedings:</strong> Expert guidance in Hindu, Muslim, Christian, and Special Marriage Act divorce cases.</li>
+                    <li><strong>Alimony & Maintenance:</strong> Strategic legal support for securing fair alimony and financial maintenance, including child custody and visitation rights.</li>
+                    <li><strong>Appeals:</strong> Comprehensive handling of appeals from Family Court, District Courts, and All Sub Courts across Tamil Nadu.</li>
+                    <li><strong>Dowry & Domestic Violence:</strong> Strong representation in cases related to Dowry Prohibition, Dowry Death, and Domestic Violence.</li>
+                </ul>
+            </div>
+
+            <div class="practice-detail">
+                <h3><i class="fa-solid fa-gavel"></i> Criminal Defense & Appeals</h3>
+                <ul>
+                    <li><strong>Bail & Anticipatory Bail:</strong> Urgent legal action for securing bail and protecting against arbitrary arrest alongside connected matters.</li>
+                    <li><strong>Criminal Appeals:</strong> Representation in High Courts of Madras, Andhra Pradesh, Telangana, and Karnataka, plus Session & District Courts.</li>
+                    <li><strong>Habeas Corpus:</strong> Filing petitions for the production of persons in unlawful custody and custodial death cases.</li>
+                    <li><strong>Trial Court Appearance:</strong> Vigorous defense in Magistrate, Sessions, and District Courts throughout Tamil Nadu.</li>
+                </ul>
+            </div>
+
+            <div class="practice-detail">
+                <h3><i class="fa-solid fa-building-columns"></i> Waqf & Property Litigation</h3>
+                <ul>
+                    <li><strong>Waqf Management:</strong> Legal matters regarding Muttawali appointment, removal, and administration.</li>
+                    <li><strong>Property Disputes:</strong> Rent cases, fresh lease agreements, and renewal of Waqf property leases.</li>
+                    <li><strong>Waqf Tribunal & Writs:</strong> Specialized writ petitions and tribunal cases relating to Waqf Board decisions.</li>
+                    <li><strong>Civil Revisions:</strong> Filing revisions in High Courts of Madras, Andhra Pradesh, Telangana, and Karnataka.</li>
+                </ul>
+            </div>
+
+            <div class="practice-detail">
+                <h3><i class="fa-solid fa-house-chimney"></i> Civil & Real Estate</h3>
+                <ul>
+                    <li><strong>Civil Suits:</strong> Filing and defending suits for injunction, recovery, specific performance, and civil appeals.</li>
+                    <li><strong>Property Partition:</strong> Handling complex family property partitions and real estate title disputes.</li>
+                    <li><strong>Arbitration & HR&CE:</strong> Alternative dispute resolution, plus legal representation for Kovil (Temple) properties and HR&CE board.</li>
+                </ul>
+            </div>
+
+            <div class="practice-detail">
+                <h3><i class="fa-solid fa-user-tie"></i> Disciplinary Proceedings</h3>
+                <ul>
+                    <li><strong>Employment Law:</strong> Representing delinquent officials in TDP cases and disciplinary inquiries.</li>
+                    <li><strong>Charge Memo Defense:</strong> Drafting detailed explanations to charge memos and representing in TNCS appeals to the Government.</li>
+                    <li><strong>Punishment Appeals:</strong> Challenging unjust punishments through statutory appeals and review petitions.</li>
+                    <li><strong>Service Writs:</strong> Filing writ petitions and civil revisions in the High Court against illegal termination or disciplinary actions.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container fade-in">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What is Anticipatory Bail?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Anticipatory bail is a legal provision that allows a person to seek bail in anticipation of an arrest for a non-bailable offense. It is filed under Section 438 of the Code of Criminal Procedure (CrPC).
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How long does a mutual consent divorce take?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        A mutual consent divorce typically takes between 6 to 18 months, depending on the mandatory cooling-off period and the court's schedule.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What are the grounds for a Writ Petition?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Writ petitions can be filed in High Courts (Article 226) or the Supreme Court (Article 32) when fundamental rights are violated or when an authority fails to perform its legal duty.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What is the role of a Muttawali in Waqf property?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        A Muttawali is a manager or custodian of a Waqf property. They are responsible for the administration and ensuring the property is used for the intended charitable or religious purposes according to the Waqf deed.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What should I do if I receive a Charge Memo from my employer?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        You should immediately seek legal advice to draft a precise and factual explanation. Failure to respond adequately can lead to disciplinary action or termination.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container fade-in">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="details-grid">
+                
+                <div class="form-box">
+                    <h3>Request a Consultation</h3>
+                    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you" class="contact-form" id="contact-form">
+                        <input type="hidden" name="form-name" value="contact">
+                        <p style="display:none">
+                            <label>Don't fill this: <input name="bot-field"></label>
+                        </p>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 00000 00000">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Issue Description</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Brief description of your issue, pending cases, and problems you are facing..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" id="form-submit-btn" style="width: 100%; margin: 0;">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                        <div id="form-status" style="margin-top: 15px; text-align: center; display: none;"></div>
+                    </form>
+                </div>
+
+                <div class="details-box">
+                    <h2>Our Locations</h2>
+                    <p><i class="fa-solid fa-location-dot"></i> <span><strong>Head Office:</strong><br>No. 125, Angappan Street, Parrys, Chennai - 600001</span></p>
+                    <p><i class="fa-solid fa-building-user"></i> <span><strong>High Court Chamber:</strong><br>No. 304, New Additional Law Chamber</span></p>
+                    <p><i class="fa-solid fa-map-pin"></i> <span><strong>Triplicane Branch:</strong><br>No. 2/5, Singaperumal Kovil Street, Triplicane, Chennai - 600005</span></p>
+                    
+                    <div class="contact-numbers">
+                        <h3 style="color: var(--primary-color); margin-bottom: 15px;"><i class="fa-solid fa-headset"></i> Direct Contact</h3>
+                        <p style="margin-bottom: 5px;"><strong>Primary:</strong> +91 87787 40534 | +91 99425 20778</p>
+                        <p style="margin-bottom: 0;"><strong>Secondary:</strong> +91 87787 40534 | +91 96885 25768</p>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 15px;">Office Hours</h3>
+                        <ul style="padding-left: 20px; color: var(--text-dark);">
+                            <li style="margin-bottom: 10px;">Monday - Friday: 10:00 AM - 8:00 PM</li>
+                            <li style="margin-bottom: 10px;">Saturday: 10:00 AM - 6:00 PM</li>
+                            <li>Sunday: By Appointment Only</li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container fade-in">
+            <p class="footer-disclaimer"><strong>Disclaimer & Confirmation:</strong> In compliance with the Bar Council of India's regulations, SMK Lawyers does not solicit work or engage in advertising. By visiting this site, you acknowledge that you are voluntarily seeking information for personal use. This website is not an advertisement, personal communication, solicitation, or inducement for employment. Accessing this site does not establish a lawyer-client relationship.</p>
+            <p class="footer-copyright">&copy; 2026 SMK Lawyers. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Scroll Fade Animation
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+
+            // Contact Form AJAX Submission
+            const contactForm = document.getElementById('contact-form');
+            const formStatus = document.getElementById('form-status');
+            const submitBtn = document.getElementById('form-submit-btn');
+
+            contactForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+                formStatus.style.display = 'none';
+
+                try {
+                    const response = await fetch('/', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                        body: new URLSearchParams(new FormData(contactForm)).toString(),
+                    });
+
+                    if (response.ok) {
+                        formStatus.style.display = 'block';
+                        formStatus.style.color = '#16a34a';
+                        formStatus.innerHTML = '<i class="fa-solid fa-circle-check"></i> Thank you! Your consultation request has been sent successfully. We will contact you shortly.';
+                        contactForm.reset();
+                    } else {
+                        throw new Error('Submission failed');
+                    }
+                } catch (error) {
+                    formStatus.style.display = 'block';
+                    formStatus.style.color = '#dc2626';
+                    formStatus.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Something went wrong. Please try again or call us directly.';
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send Message';
+                }
+            });
+
+            // FAQ Accordion Toggle functionality
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const answer = question.nextElementSibling;
+                    const icon = question.querySelector('.faq-icon');
+                    
+                    if (answer.style.display === 'block') {
+                        answer.style.display = 'none';
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        // Optional: Close other open FAQs
+                        document.querySelectorAll('.faq-answer').forEach(ans => ans.style.display = 'none');
+                        document.querySelectorAll('.faq-icon').forEach(icn => icn.style.transform = 'rotate(0deg)');
+                        
+                        answer.style.display = 'block';
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
