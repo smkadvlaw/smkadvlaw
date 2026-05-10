@@ -1,26 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="keywords" content="Advocate Chennai, Criminal Lawyer Chennai, Divorce Lawyer Chennai, High Court Advocate Chennai, Bail Lawyer Chennai, Waqf Lawyer Tamil Nadu">
+<meta name="author" content="SMK Lawyers">
+<meta property="og:title" content="SMK Lawyers Chennai">
+<meta property="og:description" content="Expert advocates and legal consultants in Chennai and Tamil Nadu.">
+<meta property="og:type" content="website">
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+   <meta http-equiv="Content-Security-Policy" 
+content="default-src 'self' https: data: 'unsafe-inline' 'unsafe-eval';">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SMK Lawyers - Advocates in Chennai and Tamil Nadu. Expertise in Anticipatory Bail, Alimony, Criminal, Civil, Consumer, Writ Petition, Waqf, etc.">
+    <meta name="description" content="SMK Lawyers - Advocates in Chennai and Tamil Nadu. Experts in Anticipatory Bail, Alimony, Criminal, Civil, Consumer, Writ Petition, Waqf, etc.">
     <title>SMK Lawyers | Justice You Deserve</title>
     
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-790724215"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'AW-790724215');
-    </script>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
     <style>
         /* CSS Variables */
@@ -34,8 +30,28 @@
             --transition: all 0.3s ease-in-out;
             --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
         }
+.whatsapp-float{
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 25px;
+    right: 25px;
+    background: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
 
-        /* Base Styles & Reset */
+.whatsapp-float:hover{
+    transform: scale(1.08);
+}        /* Base Styles & Reset */
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; scroll-padding-top: 80px; }
         body { font-family: 'Inter', sans-serif; line-height: 1.7; color: var(--text-dark); background-color: var(--bg-light); overflow-x: hidden; }
@@ -56,14 +72,19 @@
             border-bottom: 3px solid var(--secondary-color);
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
-        .header-content { display: flex; justify-content: space-between; align-items: center; }
+        .header-content { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
         header .logo { font-size: 28px; font-weight: 700; letter-spacing: 1px; color: var(--white); }
         header .logo span { color: var(--secondary-color); }
+        
+        /* Navigation */
         header nav ul { list-style: none; display: flex; align-items: center; gap: 25px; }
         header nav a { color: var(--white); text-transform: uppercase; font-size: 14px; font-weight: 500; letter-spacing: 0.5px; }
         header nav a:hover { color: var(--secondary-color); }
         .lang-toggle { background: var(--secondary-color); padding: 8px 15px; border-radius: 4px; font-weight: 600; }
         .lang-toggle:hover { background: var(--white); color: var(--secondary-color) !important; }
+        
+        /* Mobile Menu Toggle */
+        .menu-toggle { display: none; font-size: 24px; color: var(--white); cursor: pointer; }
 
         /* Hero Section */
         #hero {
@@ -86,10 +107,15 @@
         /* Buttons */
         .btn-primary, .btn-secondary {
             display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-            padding: 15px 30px; font-size: 16px; font-weight: 600; border-radius: 5px; cursor: pointer; margin: 10px; transition: var(--transition);
+            padding: 15px 30px; font-size: 16px; font-weight: 600; border-radius: 5px; cursor: pointer; margin: 10px;
+            transition: var(--transition);
         }
         .btn-primary { background: var(--secondary-color); color: var(--white); border: 2px solid var(--secondary-color); }
         .btn-primary:hover { background: transparent; color: var(--secondary-color); }
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-2px);
+}
         .btn-secondary { background: transparent; color: var(--white); border: 2px solid var(--white); }
         .btn-secondary:hover { background: var(--white); color: var(--primary-color); }
 
@@ -128,7 +154,7 @@
 
         /* Contact Section */
         #contact { background: var(--bg-light); }
-        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 50px; }
+        .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 50px; }
         .form-box { background: var(--white); padding: 40px; border-radius: 12px; box-shadow: var(--box-shadow); border-top: 6px solid var(--primary-color); }
         .form-box h3 { color: var(--primary-color); margin-bottom: 25px; font-size: 24px; }
         .contact-form .form-group { margin-bottom: 20px; }
@@ -148,18 +174,70 @@
         /* Scroll Animations */
         .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
+.content-box,
+.practice-detail,
+.form-box,
+.faq-item,
+.mv-card,
+.contact-numbers {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-        /* Responsive */
+.content-box:hover,
+.practice-detail:hover,
+.form-box:hover,
+.faq-item:hover,
+.mv-card:hover,
+.contact-numbers:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+        /* Mobile Responsiveness Improvements */
         @media(max-width: 900px) {
+            .header-content { flex-wrap: wrap; }
+            .menu-toggle { display: block; } /* Show hamburger */
+            
+            header nav {
+                display: none; /* Hide standard nav */
+                width: 100%;
+                margin-top: 15px;
+            }
+            header nav.active {
+                display: block; /* Show when toggled */
+            }
+header nav a.active {
+    color: var(--secondary-color);
+}
+            header nav ul {
+                flex-direction: column;
+                background: rgba(26, 35, 126, 0.98);
+                padding: 20px;
+                border-radius: 8px;
+                gap: 15px;
+            }
+            
+            #hero { padding: 80px 20px; min-height: 60vh; }
             #hero h1 { font-size: 40px; }
-            .header-content { flex-direction: column; gap: 15px; }
-            header nav ul { flex-wrap: wrap; justify-content: center; }
+            #hero p { font-size: 18px; }
+            section { padding: 60px 0; }
         }
+
         @media(max-width: 600px) {
+            .container { padding: 0 15px; }
             #hero h1 { font-size: 32px; }
-            .btn-primary, .btn-secondary { width: 100%; margin: 10px 0; }
-            .content-box, .practice-detail, .form-box { padding: 30px 20px; }
-            .mission-vision { grid-template-columns: 1fr; }
+            #hero h2 { font-size: 24px; }
+            #hero h3 { font-size: 20px; }
+            .btn-primary, .btn-secondary { width: 100%; margin: 10px 0; display: flex; }
+            
+            /* Responsive Content Boxes */
+            .content-box, .practice-detail, .form-box { padding: 25px 15px; }
+            .mission-vision { grid-template-columns: 1fr; gap: 20px; }
+            
+            .section-title { font-size: 28px; margin-bottom: 35px; }
+            .practice-detail h3 { font-size: 22px; flex-direction: column; align-items: flex-start; gap: 10px; }
+            .faq-question { font-size: 16px; padding: 15px 20px; }
+            .faq-answer { padding: 0 20px 15px; }
         }
     </style>
 </head>
@@ -168,7 +246,12 @@
     <header>
         <div class="container header-content">
             <a href="#hero" class="logo">SMK <span>Lawyers</span></a>
-            <nav>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <nav id="nav-menu">
                 <ul>
                     <li><a href="#hero">Home</a></li>
                     <li><a href="#about">About Us</a></li>
@@ -183,10 +266,10 @@
 
     <section id="hero">
         <div class="container hero-content fade-in">
-            <h1>Top Advocates and Lawyers in Chennai and Tamil Nadu</h1>
+            <h1> Experienced Advocates, Lawyers & Legal Consultants in Chennai and Across Tamil Nadu</h1>
             <h2>Expert Legal Approach</h2>	
-            <h3>We believe justice only</h3>
-            <p>Providing strategic representation at every stage of the legal process and proceedings right from the trial courts to the top court of India - Supreme Court of India. We protect your rights with clear, actionable advice.</p>
+            <h3>We believe in justice	</h3>
+            <p>Providing strategic legal representation from Trial Courts to the Supreme Court of India. We protect your rights with clear, actionable advice.</p>
             <a href="#contact" class="btn-primary"><i class="fa-solid fa-scale-balanced"></i> Request Consultation</a>
             <a href="tel:+918778740534" class="btn-secondary"><i class="fa-solid fa-phone"></i> +91 87787 40534</a>
         </div>
@@ -199,7 +282,7 @@
                 <h3>Our Story</h3>
                 <p>At <strong>SMK Lawyers and Associates</strong>, strategic courtroom advocacy are the cornerstones of our practice. We provide high-caliber, meticulous representation to clients facing multifaceted legal challenges throughout Tamil Nadu and across India.</p>
                 <p>Our legal team, led by Senior Advocate Murali Krishnan, brings deep expertise to high-stakes litigation, demonstrating a proven history of success in our cases. We possess specialized proficiency in all fields of law and advocacy. We offer strategic and pragmatic representation in all law matters, from trial courts to the Supreme Court of India.</p>
-                <p>We empower our clients with complete transparency. We provide triangular consultancy in English, Tamil, and Hindi. Analyzing legal precedents is our primary focus, safeguarding your legal rights across all judicial forums.</p>
+                <p>We empower our clients with complete transparency. We provide legal consultation in English, Tamil, and Hindi. Analyzing legal precedents is our primary focus, safeguarding your legal rights across all judicial forums.</p>
 
                 <div class="mission-vision">
                     <div class="mv-card">
@@ -210,7 +293,7 @@
                     <div class="mv-card">
                         <i class="fa-solid fa-eye"></i>
                         <h4>Our Vision</h4>
-                        <p>To be the leading law firm in Tamil Nadu, recognized for our commitment to justice and our ability to solve complex legal problems.</p>
+                        <p>Well known law firm in Chennai and Tamil Nadu, recognized for our commitment to justice and our ability to solve complex legal problems.</p>
                     </div>
                 </div>
             </div>
@@ -264,7 +347,7 @@
             </div>
 
             <div class="practice-detail">
-                <h3><i class="fa-solid fa-building-columns"></i> Waqf & Property Litigation</h3>
+                 <h3><i class="fa-solid fa-building-columns"></i> Waqf & Property Litigation</h3>
                 <ul>
                     <li><strong>Waqf Management:</strong> Legal matters regarding Muttawali appointment, removal, and administration.</li>
                     <li><strong>Property Disputes:</strong> Rent cases, fresh lease agreements, and renewal of Waqf property leases.</li>
@@ -360,31 +443,36 @@
                 
                 <div class="form-box">
                     <h3>Request a Consultation</h3>
-                    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you" class="contact-form" id="contact-form">
-                        <input type="hidden" name="form-name" value="contact">
-                        <p style="display:none">
-                            <label>Don't fill this: <input name="bot-field"></label>
+                    
+                    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
+                        
+                        <p style="display: none;">
+                            <label>Don’t fill this out if you're human: <input name="bot-field" /></label>
                         </p>
+
                         <div class="form-group">
                             <label for="name">Full Name</label>
                             <input type="text" id="name" name="name" required placeholder="Enter your full name">
                         </div>
+                        
                         <div class="form-group">
                             <label for="phone">Phone Number</label>
                             <input type="tel" id="phone" name="phone" required placeholder="+91 00000 00000">
                         </div>
+                        
                         <div class="form-group">
-                            <label for="email">Email Address</label>
+                            <label for="email">Email Address (Optional)</label>
                             <input type="email" id="email" name="email" placeholder="you@example.com">
                         </div>
+                        
                         <div class="form-group">
                             <label for="message">Issue Description</label>
                             <textarea id="message" name="message" rows="5" required placeholder="Brief description of your issue, pending cases, and problems you are facing..."></textarea>
                         </div>
-                        <button type="submit" class="btn-primary" id="form-submit-btn" style="width: 100%; margin: 0;">
+                        
+                        <button type="submit" class="btn-primary" style="width: 100%; margin: 0;">
                             <i class="fa-solid fa-paper-plane"></i> Send Message
                         </button>
-                        <div id="form-status" style="margin-top: 15px; text-align: center; display: none;"></div>
                     </form>
                 </div>
 
@@ -416,8 +504,8 @@
 
     <footer>
         <div class="container fade-in">
-            <p class="footer-disclaimer"><strong>Disclaimer & Confirmation:</strong> In compliance with the Bar Council of India's regulations, SMK Lawyers does not solicit work or engage in advertising. By visiting this site, you acknowledge that you are voluntarily seeking information for personal use. This website is not an advertisement, personal communication, solicitation, or inducement for employment. Accessing this site does not establish a lawyer-client relationship.</p>
-            <p class="footer-copyright">&copy; 2026 SMK Lawyers. All Rights Reserved.</p>
+            <p class="footer-disclaimer"><strong>Disclaimer & Confirmation:</strong> In compliance with the Bar Council of India's regulations, SMK Lawyers and Associates does not solicit work or engage in advertising. By visiting this site, you acknowledge that you are voluntarily seeking information for personal use. This website is not an advertisement, personal communication, solicitation, or inducement for employment. Accessing this site does not establish a lawyer-client relationship.</p>
+            <p class="footer-copyright">&copy; 2026 SMK Lawyers and Associates. All Rights Reserved.</p>
         </div>
     </footer>
 
@@ -442,42 +530,6 @@
             const fadeElements = document.querySelectorAll('.fade-in');
             fadeElements.forEach(el => observer.observe(el));
 
-            // Contact Form AJAX Submission
-            const contactForm = document.getElementById('contact-form');
-            const formStatus = document.getElementById('form-status');
-            const submitBtn = document.getElementById('form-submit-btn');
-
-            contactForm.addEventListener('submit', async (e) => {
-                e.preventDefault();
-                submitBtn.disabled = true;
-                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
-                formStatus.style.display = 'none';
-
-                try {
-                    const response = await fetch('/', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                        body: new URLSearchParams(new FormData(contactForm)).toString(),
-                    });
-
-                    if (response.ok) {
-                        formStatus.style.display = 'block';
-                        formStatus.style.color = '#16a34a';
-                        formStatus.innerHTML = '<i class="fa-solid fa-circle-check"></i> Thank you! Your consultation request has been sent successfully. We will contact you shortly.';
-                        contactForm.reset();
-                    } else {
-                        throw new Error('Submission failed');
-                    }
-                } catch (error) {
-                    formStatus.style.display = 'block';
-                    formStatus.style.color = '#dc2626';
-                    formStatus.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Something went wrong. Please try again or call us directly.';
-                } finally {
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send Message';
-                }
-            });
-
             // FAQ Accordion Toggle functionality
             const faqQuestions = document.querySelectorAll('.faq-question');
             faqQuestions.forEach(question => {
@@ -498,8 +550,27 @@
                     }
                 });
             });
+
+            // Mobile Menu Toggle logic
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navMenu = document.getElementById('nav-menu');
+            const navLinks = document.querySelectorAll('#nav-menu ul li a');
+
+            mobileMenu.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+
+            // Close mobile menu automatically when a link is clicked
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                });
+            });
         });
     </script>
 
+<a href="https://wa.me/918778740534" class="whatsapp-float" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
 </body>
 </html>
